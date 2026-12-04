@@ -1,6 +1,6 @@
 # Liste de tâches
 
-Application web de suivi de tâches (HTML, CSS, JavaScript) réalisée par le groupe XX.
+Application web de suivi de tâches (HTML, CSS, JavaScript) réalisée par le groupe 01.
 On peut ajouter une tâche, la barrer d'un clic, et le compteur indique les tâches restantes.
 
 ## Équipe
